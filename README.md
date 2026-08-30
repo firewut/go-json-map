@@ -1,3 +1,5 @@
+
+
 [![Godoc](http://img.shields.io/badge/godoc-reference-blue.svg?style=flat)](https://godoc.org/github.com/firewut/go-json-map) 
 [![license](http://img.shields.io/badge/license-MIT-red.svg?style=flat)](https://raw.githubusercontent.com/firewut/go-json-map/master/LICENSE)
 [![Go Report Card](https://goreportcard.com/badge/github.com/firewut/go-json-map)](https://goreportcard.com/report/github.com/firewut/go-json-map)
@@ -370,6 +372,8 @@ The library follows CRUD naming conventions:
 - **Read**: `GetProperty()` - Retrieves a property value
 - **Update**: `UpdateProperty()` - Creates or updates a property
 - **Delete**: `DeleteProperty()` - Removes a property
+
+Each operation also accepts an optional separator string argument (default: `.`).
 
 ### Deprecated Functions
 
